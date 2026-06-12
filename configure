@@ -184,7 +184,7 @@ fi
 # ----------------------
 # Store the information where the makefile can see it. The advantage of using
 # an include file for the configuration, as opposed to generating the entire
-# mkefile from a template, is that we don't need to rerun the configure script
+# makefile from a template, is that we don't need to rerun the configure script
 # if we make changes to the makefile.
 
 cat > config.mk <<EOF
