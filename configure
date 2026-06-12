@@ -5,7 +5,7 @@ app_id='io.github.hugomg.xjump-sdl'
 
 # Help message
 # ------------
-# The command line flags for this congfigure script are inspired by the GNU
+# The command line flags for this configure script are inspired by the GNU
 # conventions. They are documented in the following links:
 # https://www.gnu.org/prep/standards/html_node/Configuration.html
 # https://www.gnu.org/software/make/manual/html_node/Makefile-Conventions.html
@@ -26,7 +26,7 @@ pkg-config to figure out the appropriate compilation flags for SDL.
 General:
     -h, --help         display this help and exit
 
-Instalation directories:
+Installation directories:
     --prefix=PREFIX    root installation directory [/usr/local]
     --bindir=DIR       where to install executables [PREFIX/bin]
     --datadir=DIR      where to install data files [PREFIX/share]
@@ -117,7 +117,7 @@ done
 # start with a "~". They can be problematic because shell tilde expansion only
 # happens if the tilde is at the start of the word. The end result is that
 # the tilde would be expanded when we present the installation paths to the
-# user but it not when those paths are used in other places.
+# user but not when those paths are used in other places.
 
 # shellcheck disable=SC2154
 for varname in prefix bindir datadir; do
@@ -184,7 +184,7 @@ fi
 # ----------------------
 # Store the information where the makefile can see it. The advantage of using
 # an include file for the configuration, as opposed to generating the entire
-# mkefile from a template, is that we don't need to rerun the configure script
+# makefile from a template, is that we don't need to rerun the configure script
 # if we make changes to the makefile.
 
 cat > config.mk <<EOF
@@ -213,7 +213,7 @@ eval bindir="$bindir"
 eval datadir="$datadir"
 
 cat <<EOF
-Configuration sucessful.
+Configuration successful.
 Run \`make\` and \`sudo make install\` to proceed with the installation.
 
 Xjump will be installed to       : ${prefix}
